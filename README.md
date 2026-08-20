@@ -2,10 +2,10 @@
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxhire.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/job-portal/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/job-portal/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/job-portal/#features)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/job-portal/#features)
 
-**MXHire** is a production-ready, white-label Job Portal clone: a complete job-board & recruitment platform with seeker, employer, and admin panels — delivered with **100% source code ownership** in **6 working days**.
+**mxhire** is a production-ready, white-label Job Portal clone: a complete job-board & recruitment platform with seeker, employer, and admin panels — delivered with **100% source code ownership** in **6 working days**.
 
 > 💼 **See it running before you talk to anyone.** Live seeker app, employer console, and admin dashboard — demo credentials are printed on the [solution page](https://miracuves.com/job-portal#demo). No sales call required.
 
@@ -71,7 +71,7 @@ flowchart LR
 - ✅ 60 days post-launch support + 12 months of free updates
 - ✅ Documentation & handover
 
-**Pricing:** from **$2,899**, transparent on the [solution page](https://miracuves.com/job-portal/#pricing) — no "contact us for quote" games.
+**Pricing:** from **$2,899**, transparent on the [solution page](https://miracuves.com/job-portal/#features) — no "contact us for quote" games.
 
 ## 🆚 Why Not Build From Scratch?
 
@@ -80,10 +80,12 @@ Custom job boards run $60k–$250k and 4–8 months. A proven white-label base g
 ## 📚 Resources
 
 - 📖 [Job Portal Clone — Full Solution Page](https://miracuves.com/job-portal) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Job Board App Cost in 2026?](https://miracuves.com/job-portal#pricing) pricing breakdown & what's included
-- 📝 [Best Job Portal Clone Script in 2026](https://miracuves.com/job-portal/blog/) features, pricing & launch guide
-- 🧠 [SEO of Job Pages: The Underrated Job Board Moat](https://miracuves.com/job-portal/blog/) long-tail programatic SEO
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/job-portal/facts/) every claim we make, verified
+- 💰 [How Much Does a Job Board App Cost in 2026?](https://miracuves.com/job-portal#features) pricing breakdown & what's included
+- 📝 [Best Job Portal Clone Script in 2026](https://miracuves.com/job-portal#features) features, pricing & launch guide
+- 🧠 [SEO of Job Pages: The Underrated Job Board Moat](https://miracuves.com/job-portal#features) long-tail programatic SEO
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/job-portal#faq) every claim we make, verified
+- 💻 [Job Portal Clone — Technical Stack](https://miracuves.com/job-portal#techstack) languages, databases, infra, payments, hosting
+- 🔄 [Job Portal Clone — How It Works / User Flow](https://miracuves.com/job-portal#flow) step-by-step product walkthrough
 
 ## 🏢 About Miracuves
 
@@ -95,7 +97,7 @@ Custom job boards run $60k–$250k and 4–8 months. A proven white-label base g
 
 ### ⚠️ Note on This Repository
 
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/job-portal/#included). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
+This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/job-portal/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
 
 *Keywords: job portal clone, job portal clone script, job board, recruitment, white label Indeed, ATS, Flutter job app, Node.js job board*
 
@@ -106,7 +108,7 @@ This repository is a product overview. The full source code is delivered to clie
 TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 ══════════════════════════════════════════════════
 {APP_NAME}        Job Portal Clone
-{MX_NAME}         MXHire
+{MX_NAME}         mxhire
 {CATEGORY}        Job Board & Recruitment Platform
 {DEMO_WEB}        mxhire.mimeld.com
 {PRICE}           $2,899
